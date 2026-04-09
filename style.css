@@ -1,0 +1,185 @@
+html{scroll-behavior:smooth;}
+
+body{
+margin:0;
+font-family:Arial;
+background:#001f2f;
+color:white;
+}
+
+/* NAVBAR */
+.navbar{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:15px 25px;
+background:#001622;
+position:fixed;
+top:0;
+left:0;
+right:0;
+z-index:1000;
+box-sizing:border-box;
+}
+
+/* HAMBURGER */
+.hamburger{
+width:30px;
+height:22px;
+display:flex;
+flex-direction:column;
+justify-content:space-between;
+cursor:pointer;
+z-index: 1001; /* Ensure hamburger stays above overlay */
+}
+
+.hamburger span{
+height:3px;
+background:white;
+border-radius:3px;
+transition:.4s;
+}
+
+.hamburger.active span:nth-child(1){
+transform:translateY(9px) rotate(45deg);
+}
+.hamburger.active span:nth-child(2){
+opacity:0;
+}
+.hamburger.active span:nth-child(3){
+transform:translateY(-9px) rotate(-45deg);
+}
+
+/* OVERLAY MENU - UPDATED WITH BLUR */
+.overlay{
+position:fixed;
+top:0;
+left:-100%;
+width:100%;
+height:100%;
+background:rgba(0, 22, 34, 0.85); /* Transparent to show blur */
+display:flex;
+justify-content:center;
+align-items:center;
+transition:.4s;
+z-index: 1000;
+backdrop-filter: blur(3px); /* Blurs background elements */
+-webkit-backdrop-filter: blur(7px);
+}
+.overlay ul{list-style:none;text-align:center;}
+.overlay li{margin:20px;}
+.overlay a{color:white;font-size:28px;text-decoration:none;}
+.overlay a:hover{color:#00ff88;}
+
+/* HERO */
+.hero{
+height:100vh;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+}
+
+#typing::after{
+content:"|";
+animation:blink 1s infinite;
+}
+@keyframes blink{50%{opacity:0;}}
+
+/* SECTIONS */
+.section{padding:100px 40px;}
+
+.card{
+background:#002b40;
+padding:20px;
+margin:20px 0;
+border-radius:10px;
+transition:.3s;
+}
+.card:hover{transform:scale(1.03);}
+
+/* SKILLS */
+.skills span{
+background:#002b40;
+padding:10px 15px;
+margin:5px;
+display:inline-block;
+border-radius:6px;
+transition:.3s;
+}
+.skills span:hover{background:#00ff88;color:black;}
+
+/* FILTER BUTTONS */
+.filters button{
+padding:10px 15px;
+margin:10px;
+border:none;
+cursor:pointer;
+background:#002b40;
+color:white;
+}
+.filters button:hover{background:#00ff88;color:black;}
+
+/* SCROLL REVEAL */
+.reveal{opacity:0;transform:translateY(60px);transition:1s;}
+.reveal.active{opacity:1;transform:translateY(0);}
+
+/* RESUME BUTTONS & MODAL */
+.resume-btns {
+    display: flex;
+    gap: 15px;
+    margin-top: 25px;
+}
+
+.btn {
+    padding: 12px 20px;
+    border: 2px solid #00ff88;
+    border-radius: 6px;
+    background: transparent;
+    color: #00ff88;
+    text-decoration: none;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.btn:hover {
+    background: #00ff88;
+    color: #001f2f;
+    transform: scale(1.05);
+}
+
+.modal {
+    display: none; 
+    position: fixed; 
+    z-index: 2000; 
+    left: 0; top: 0;
+    width: 100%; height: 100%;
+    background: rgba(0, 0, 0, 0.9);
+}
+
+.modal-content {
+    background: #002b40;
+    margin: 5% auto;
+    padding: 20px;
+    width: 90%;
+    max-width: 900px;
+    border-radius: 10px;
+    border: 1px solid #00ff88;
+}
+
+.modal-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+.close-btn {
+    font-size: 30px;
+    cursor: pointer;
+    color: #00ff88;
+}

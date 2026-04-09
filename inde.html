@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Keerthan S | Portfolio</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<link rel="stylesheet" href="style.css">
+
+<!-- Icons -->
+<link href="https://cdnjs.cloudflare.com" rel="stylesheet">
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar">
+    <div class="logo">KEERTHAN S</div>
+
+    <div class="hamburger" onclick="toggleMenu()" id="hamburger">
+        <span></span>
+        <span></span>
+        <span></span>
+    </div>
+</nav>
+
+<!-- OVERLAY MENU -->
+<div class="overlay" id="overlayMenu">
+    <ul>
+        <li><a href="#home" onclick="toggleMenu()">Home</a></li>
+        <li><a href="#about" onclick="toggleMenu()">About</a></li>
+        <li><a href="#education" onclick="toggleMenu()">Education</a></li>
+        <li><a href="#projects" onclick="toggleMenu()">Projects</a></li>
+        <li><a href="#skills" onclick="toggleMenu()">Skills</a></li>
+        <li><a href="#contact" onclick="toggleMenu()">Contact</a></li>
+    </ul>
+</div>
+
+<!-- HERO -->
+<section class="hero" id="home">
+    <h1>Keerthan S</h1>
+    <h2>I'm <span id="typing"></span></h2>
+
+    <div class="social-icons">
+        <a href="#"><i class="fab fa-linkedin"></i></a>
+        <a href="#"><i class="fab fa-github"></i></a>
+        <a href="#"><i class="fab fa-google"></i></a>
+    </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="section reveal">
+    <h2 class="section-title">ABOUT</h2>
+    <p>I am a final-year B.E student who loves solving real-world problems using code.</p> 
+    <p>I enjoy DSA and building projects because I love breaking problems into clean logic.</p>
+    <p>My goal is to become a software engineer and build scalable products that impact users.</p> 
+    
+    <!-- RESUME BUTTONS -->
+    <div class="resume-btns">
+        <button class="btn" id="viewResumeBtn"><i class="fas fa-eye"></i> View Resume</button>
+        <a href="resume.pdf" download="Keerthan_S_Resume.pdf" class="btn"><i class="fas fa-download"></i> Download Resume</a>
+    </div>
+</section>
+
+<!-- EDUCATION -->
+<section id="education" class="section reveal">
+    <h2 class="section-title">EDUCATION</h2>
+    <div class="card">
+        <h3>KVG College of Engineering</h3>
+        <p>B.E in AI & ML (2022 - 2026)</p>
+        <p>Percentage: 87%</p>
+    </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects" class="section">
+    <h2 class="section-title">PROJECTS</h2>
+
+    <div class="filters">
+        <button onclick="filterProjects('all')">ALL</button>
+        <button onclick="filterProjects('ai')">AI</button>
+        <button onclick="filterProjects('iot')">IOT</button>
+    </div>
+
+    <div class="card project ai reveal">
+        <h3>Face detection Expression Recognition</h3>
+        <p>Machine learning based Face and Emotion capturing model.</p>
+    </div>
+
+    <div class="card project iot reveal">
+        <h3>Smart Glass for visually Impaired using Raspberry Pi</h3>
+        <p>IOT based model that helps visually impaired people navigate independently.</p>
+    </div>
+
+    <div class="card project ai reveal">
+        <h3>Voice Controlled Bill Generator</h3>
+        <p>Python + Speech Recognition based billing system.</p>
+    </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills" class="section reveal">
+    <h2 class="section-title">SKILLS</h2>
+    <div class="skills">
+        <span>Python</span>
+        <span>C Language</span>
+        <span>MySQL</span>
+        <span>MongoDB</span>
+        <span>TensorFlow</span>
+        <span>PyTorch</span>
+        <span>React</span>
+        <span>PowerBI</span>
+        <span>Tableau</span>
+        <span>Git&Github</span>
+        <span>CNN,LLM</span>
+    </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="section reveal">
+    <h2 class="section-title">CONTACT</h2>
+    <div class="card">
+        <p>Email: keerthans755@gmail.com</p>
+        <p>Phone: +91 7619593023</p>
+        <p>Location: Bangalore, Karnataka, India</p>
+    </div>
+</section>
+
+<!-- RESUME MODAL -->
+<div id="resumeModal" class="modal">
+    <div class="modal-content">
+        <div class="modal-header">
+            <h3 style="margin:0; color:#00ff88;">Resume Preview</h3>
+            <span class="close-btn">&times;</span>
+        </div>
+        <iframe src="resume.pdf" width="100%" height="550px" style="border:none;"></iframe>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
